@@ -35,4 +35,4 @@ You can turn off location access for TagTrax at any time in your phone's setting
 
 **Questions**
 
-Ask your manager, or contact Lazy Day at **TODO (Evan): a Lazy Day privacy contact name and email address**. You can also ask to see the information TagTrax holds about you, as our Privacy Policy explains.
+Ask your manager, or contact Lazy Day at Heather at heather@lazydayrafts.com. You can also ask to see the information TagTrax holds about you, as our Privacy Policy explains.
