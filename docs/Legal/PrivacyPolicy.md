@@ -4,7 +4,7 @@
 
 This privacy policy explains how Lazy Day Raft Rentals ("Lazy Day", "we", "us") handles personal information in TagTrax (also shown as TapTrack), our staff app for Android and iOS, and in the TagTrax web pages that staff sign in to (together, the "Application").
 
-Lazy Day is based in Alberta, Canada. We handle personal information under Alberta's *Personal Information Protection Act* (PIPA) and any other privacy law that applies to us.
+Lazy Day is based in Alberta, Canada. We handle personal information under Alberta's *Personal Information Protection Act* (PIPA). When personal information moves across provincial or national borders, Canada's federal privacy law, the *Personal Information Protection and Electronic Documents Act* (PIPEDA), can also apply.
 
 **Who uses the Application**
 
@@ -12,13 +12,15 @@ The Application is a work tool for Lazy Day staff and for other people Lazy Day 
 
 **Information about staff and other authorized users**
 
-- **Account details:** your name, work email address, the account you sign in with, and your role and permissions in the Application.
+- **Account details:** your name, the email address of the Google account you sign in with (for most staff this is a personal account, not a work address), your role and permissions in the Application, any end date for your access, and a history of changes to your access, with who made each change, when, and the reason they gave.
+- **Sign-in sessions:** when you signed in, when you last used the Application, and an identifier for the device you signed in on.
 - **Alert settings:** a phone number, if you choose to give one for work alerts.
 - **Activity log:** a record of the actions you take, such as check-ins, check-outs, repairs and shuttle changes, with the time, the app version, the device platform, an identifier for that installation of the app, and network details including your IP address.
 - **Location:** your device's precise location each time the Application writes an entry to its activity log, only while the Application is open and only if you have allowed location access. The [Staff Location Notice](StaffLocationNotice.md) explains this in more detail.
 - **Photos:** pictures you take or choose for repair records.
 - **Error reports:** technical details about crashes and errors in the Application.
 - **Beta access:** if you install the iOS beta on a personal device, the Apple ID email address you give us so that we can invite you.
+- **Cookies on the web pages:** the staff web pages use cookies to keep you signed in and to remember whether you chose a light or dark display. They are not used for advertising or to track you on other sites.
 
 **Information about guests**
 
@@ -39,7 +41,7 @@ The Application does not show ads and contains no advertising trackers. We do no
 
 **Where your information is stored, including outside Canada**
 
-Our own server is in Canada. The company that hosts it is based in the United States. We also use the service providers below, and most of them store or process information **outside Canada, mainly in the United States**. While it is there, the laws of that country apply to it, and authorities there may be able to get access to it under those laws.
+Our own server is in Canada. The company that hosts it is based in the United States. We also use the service providers below, and most of them store or process information **outside Canada, mainly in the United States**. While it is there, the laws of that country apply to it, and courts, law enforcement and national security authorities there may be able to get access to it under those laws.
 
 | Service provider (type) | What it receives | Country |
 | --- | --- | --- |
@@ -57,7 +59,14 @@ You can ask us for more information about how our service providers outside Cana
 
 **Who we share it with**
 
-We share personal information only with the service providers above, so that they can provide their service to us, and when the law requires it, such as under a court order. Inside Lazy Day, staff see only what their role in the Application allows. The activity log, including location, can be viewed only by the developers who maintain TagTrax and by Lazy Day's owners, to keep the system running and secure.
+We share personal information only:
+
+- with the service providers above, so that they can provide their service to us. They may use it only for that service, and we stay responsible for personal information they handle for us;
+- with our accountants and other professional advisers when they need it to help us, for example with tax filings;
+- on a limited basis with a buyer or merger partner, if all or part of Lazy Day's business is sold or merged, as Alberta's law allows;
+- when the law requires or allows it, for example to comply with a court order, for an investigation or legal proceeding, or in an emergency that threatens someone's life, health or safety.
+
+Inside Lazy Day, staff see only what their role in the Application allows. The activity log, including location, can be viewed only by the developers who maintain TagTrax and by Lazy Day's owners, to keep the system running and secure.
 
 **How long we keep it**
 
@@ -65,11 +74,13 @@ We keep personal information only as long as we reasonably need it for business 
 
 | Information | How long we keep it |
 | --- | --- |
-| Guest booking, trip and payment records | Six years after the end of the tax year they relate to, which is how long Canada's tax rules require business records to be kept |
+| Guest booking, trip and payment records | Six years after the end of the tax year they relate to, which is how long Canada's tax rules require business records to be kept, or longer if those rules require it in a particular case |
 | Repair records and photos | Six years after the end of the tax year they relate to, like our other business records |
 | Staff activity log, including location | Up to one year |
 | Daily loyalty summaries in team messaging | Up to one year |
-| Staff accounts and alert settings | Access is switched off when someone stops working with Lazy Day, and account details and alert settings are deleted one year after that. A staff name recorded on a booking or repair record stays with that record. |
+| Staff accounts, alert settings and sign-in sessions | Access is switched off when someone stops working with Lazy Day, and account details, alert settings and sign-in records are deleted one year after that. A staff name recorded on a booking or repair record stays with that record. |
+
+If a record is needed for an open investigation, claim or legal proceeding, we may keep it until that is finished, and then delete it as above.
 
 **Security**
 
@@ -77,11 +88,14 @@ The Application needs a staff sign-in, and each person sees only what their role
 
 **If there is a privacy breach**
 
-If personal information is lost, or accessed or shared without authorization, and there is a real risk of significant harm to anyone, we will tell Alberta's Information and Privacy Commissioner without unreasonable delay, and we will tell the people affected as the law requires.
+If personal information is lost, or accessed or shared without authorization, and there is a real risk of significant harm to anyone, we will tell Alberta's Information and Privacy Commissioner in writing without unreasonable delay. We will also tell the people affected when the Commissioner requires it, and we may tell them sooner so that they can protect themselves.
 
 **Your rights**
 
-You can ask to see the personal information we hold about you and ask us to correct it. Send your request to the contact below. We will answer within the time Alberta's law allows, which is normally 45 days. If you are not satisfied with our answer, you can contact the Office of the Information and Privacy Commissioner of Alberta.
+- **See and correct your information:** you can ask to see the personal information we hold about you and ask us to correct it. Send your request in writing, by email is fine, to the contact below. If you can't make a written request, tell us and we'll find another way. We will answer within 45 days. Alberta's law lets us take longer in some cases, and if we need to, we'll tell you why and when to expect an answer.
+- **Withdraw consent:** where you gave us consent, for example to loyalty membership, you can withdraw it by telling us. We'll tell you if that changes what we can do for you. We may still keep information that the law requires us to keep, and staff information we reasonably need to manage your work with Lazy Day.
+- **Ask us to delete your information:** TagTrax accounts are set up by Lazy Day, not created by you in the app. To ask us to close your account and delete your information, contact us below. We'll switch off your access, delete what we don't need to keep, and tell you what we keep and why, following the retention table above.
+- **Complain:** if you are not satisfied with our answer, you can contact the [Office of the Information and Privacy Commissioner of Alberta](https://oipc.ab.ca). Where federal law applies, you can also contact the [Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca).
 
 **Changes to this policy**
 
@@ -91,4 +105,4 @@ This privacy policy is effective as of 2026-12-17.
 
 **Contact us**
 
-For privacy questions or requests, contact Heather at heather@lazydayrafts.com.
+Heather is the person responsible for privacy at Lazy Day, including questions about our service providers outside Canada. For privacy questions or requests, contact Heather at heather@lazydayrafts.com.

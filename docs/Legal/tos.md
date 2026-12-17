@@ -6,6 +6,8 @@ These terms apply to TagTrax (also shown as TapTrack), the Lazy Day Raft Rentals
 
 By signing in to or using the Application, you agree to these terms. Our [Privacy Policy](PrivacyPolicy.md) explains how we handle personal information in the Application, and it forms part of these terms.
 
+If these terms and your employment agreement, or another written Lazy Day policy that applies to you, say different things, the employment agreement or that policy applies.
+
 **Who may use the Application**
 
 The Application is a work tool. Only Lazy Day staff and other people Lazy Day authorizes may use it, and only for Lazy Day work. Lazy Day decides who has access and what each person can see or change, and can change or end anyone's access at any time, including when their work with Lazy Day ends.

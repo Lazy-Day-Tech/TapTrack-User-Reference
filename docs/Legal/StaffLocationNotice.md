@@ -27,7 +27,7 @@ Location is stored with the activity log in a logging and monitoring service bas
 
 **How long it is kept**
 
-Activity log entries, including location, are kept for up to one year and then deleted.
+Activity log entries, including location, are kept for up to one year and then deleted. If an entry is needed for an open investigation, claim or legal proceeding, we may keep it until that is finished.
 
 **If you do not want your location recorded**
 
