@@ -6,8 +6,9 @@ Access other pages of documentation from here
   - [Repair Management](https://lazy-day-tech.github.io/TapTrack-User-Reference/Guides/RepairManagement)
   - [Shuttle Management](https://lazy-day-tech.github.io/TapTrack-User-Reference/Guides/ShuttleManagement)
   - [Reporting](https://lazy-day-tech.github.io/TapTrack-User-Reference/Guides/Reporting)
-- [Terms and Conditions](https://lazy-day-tech.github.io/TapTrack-User-Reference/Legal/tos)
+- [Terms of Use](https://lazy-day-tech.github.io/TapTrack-User-Reference/Legal/tos)
 - [Privacy Policy](https://lazy-day-tech.github.io/TapTrack-User-Reference/Legal/PrivacyPolicy)
+- [Staff Location Notice](https://lazy-day-tech.github.io/TapTrack-User-Reference/Legal/StaffLocationNotice)
 - API 
   - [Data](https://lazy-day-tech.github.io/TapTrack-User-Reference/API/Data)
   - [KeyStore](https://lazy-day-tech.github.io/TapTrack-User-Reference/API/KeyStore)
