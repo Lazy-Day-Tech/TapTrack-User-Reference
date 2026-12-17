@@ -48,8 +48,8 @@ Our own server runs in Canada (Vancouver). We also use the service providers bel
 | Team messaging service | A daily loyalty summary listing guest names, email addresses, booking numbers and amounts paid | United States |
 | Network and security service that carries traffic to our server | Traffic passing to and from our server | United States company with servers in many countries |
 | Google sign-in | Your sign-in to the Application | United States |
-| Online booking system | Guest booking details are collected there and sent to us | **TODO (Evan): confirm country** |
-| Loyalty pass provider | Loyalty membership number and points only | **TODO (Evan): confirm country** |
+| Online booking system | Guest booking details are collected there and sent to us | United States |
+| Loyalty pass provider | Loyalty membership number and points only | United States |
 | Apple TestFlight and Google Play | What you give them to install the Application | United States |
 
 **TODO (Evan): decide whether to name each provider. The law asks for the countries and the purposes; naming the companies is optional.**
@@ -58,7 +58,7 @@ You can ask us for more information about how our service providers outside Cana
 
 **Who we share it with**
 
-We share personal information only with the service providers above, so that they can provide their service to us, and when the law requires it, such as under a court order. Inside Lazy Day, staff see only what their role in the Application allows.
+We share personal information only with the service providers above, so that they can provide their service to us, and when the law requires it, such as under a court order. Inside Lazy Day, staff see only what their role in the Application allows. The activity log, including location, can be viewed only by the developers who maintain TagTrax and by Lazy Day's owners, to keep the system running and secure.
 
 **How long we keep it**
 
@@ -66,11 +66,11 @@ We keep personal information only as long as we reasonably need it for business 
 
 | Information | How long we keep it |
 | --- | --- |
-| Guest booking and trip details | **TODO (Evan)** |
-| Staff activity log, including location | **TODO (Evan): match the logging service's retention setting** |
-| Daily loyalty summaries in team messaging | **TODO (Evan)** |
-| Repair records and photos | **TODO (Evan)** |
-| Staff accounts and alert settings | **TODO (Evan): for example, removed within a set time after someone leaves** |
+| Guest booking, trip and payment records | Six years after the end of the tax year they relate to, which is how long Canada's tax rules require business records to be kept |
+| Repair records and photos | Six years after the end of the tax year they relate to, like our other business records |
+| Staff activity log, including location | Up to one year |
+| Daily loyalty summaries in team messaging | Up to one year |
+| Staff accounts and alert settings | Access is switched off when someone stops working with Lazy Day, and account details and alert settings are deleted one year after that. A staff name recorded on a booking or repair record stays with that record. |
 
 **Security**
 

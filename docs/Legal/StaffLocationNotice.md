@@ -23,11 +23,11 @@ We do not use it to follow your movements outside of your actions in the app.
 
 **Who can see it**
 
-Location is stored with the activity log in a logging and monitoring service based in the United States, as our Privacy Policy explains. Only **TODO (Evan): who at Lazy Day can view the activity log, for example the TagTrax technical team and managers** can see it.
+Location is stored with the activity log in a logging and monitoring service based in the United States, as our Privacy Policy explains. Only the developers who maintain TagTrax and Lazy Day's owners can see it, to keep the system running and secure.
 
 **How long it is kept**
 
-**TODO (Evan): match the logging service's retention setting, for example "Activity log entries, including location, are deleted after 30 days."**
+Activity log entries, including location, are kept for up to one year and then deleted.
 
 **If you do not want your location recorded**
 
