@@ -15,7 +15,7 @@ The Application is a work tool for Lazy Day staff and for other people Lazy Day 
 - **Account details:** your name, work email address, the Google account you sign in with, and your role and permissions in the Application.
 - **Alert settings:** a phone number, if you choose to give one for work alerts.
 - **Activity log:** a record of the actions you take, such as check-ins, check-outs, repairs and shuttle changes, with the time, the app version, the device platform, an identifier for that installation of the app, and network details including your IP address.
-- **Location:** your device's precise location at the moment a recorded action happens, only while the Application is open and only if you have allowed location access. The [Staff Location Notice](StaffLocationNotice) explains this in more detail.
+- **Location:** your device's precise location each time the Application writes an entry to its activity log, only while the Application is open and only if you have allowed location access. The [Staff Location Notice](StaffLocationNotice.md) explains this in more detail.
 - **Photos:** pictures you take or choose for repair records.
 - **Error reports:** technical details about crashes and errors in the Application.
 - **Beta access:** if you install the iOS beta on a personal device, the Apple ID email address you give us so that we can invite you.
