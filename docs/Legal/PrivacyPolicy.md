@@ -92,4 +92,4 @@ This privacy policy is effective as of **TODO (Evan): the date it goes live**.
 
 **Contact us**
 
-For privacy questions or requests, contact Lazy Day at Heather at heather@lazydayrafts.com.
+For privacy questions or requests, contact Heather at heather@lazydayrafts.com.

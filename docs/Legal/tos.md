@@ -68,4 +68,4 @@ These terms are effective as of **TODO (Evan): the date they go live**.
 
 **Contact us**
 
-For questions about these terms, contact Lazy Day at Heather at heather@lazydayrafts.com.
+For questions about these terms, contact Heather at heather@lazydayrafts.com.
