@@ -1,110 +1,95 @@
 **Privacy Policy**
 
-This privacy policy applies to the TagTrax app for mobile devices and web browsers, together with any related services operated by Lazy Day Raft Rentals (collectively, the "Application"). Lazy Day Raft Rentals is hereby referred to as the "Service Provider".
+> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below, and set the effective date at the bottom to the day this goes live.
 
-**Information Collection and Use**
+This privacy policy explains how Lazy Day Raft Rentals ("Lazy Day", "we", "us") handles personal information in TagTrax (also shown as TapTrack), our staff app for Android and iOS, and in the TagTrax web pages that staff sign in to (together, the "Application").
 
-The Application collects information when you download and use it. This information may include information such as
+Lazy Day is based in Alberta, Canada. We handle personal information under Alberta's *Personal Information Protection Act* (PIPA) and any other privacy law that applies to us.
 
-*   Your device's Internet Protocol address
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   your operating system you use
-*   The location you complete certain tasks
+**Who uses the Application**
 
-**Cookies and tracking technologies**
+The Application is a work tool for Lazy Day staff and for other people Lazy Day authorizes. It is not offered to the public and it is not directed at children. Guests do not install it, but a guest may read and accept trip warnings on a staff device during check-in, and the Application handles guest booking information so that staff can run rentals and shuttles.
 
-The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.
+**Information about staff and other authorized users**
 
-**Location Information**
+- **Account details:** your name, work email address, the Google account you sign in with, and your role and permissions in the Application.
+- **Alert settings:** a phone number, if you choose to give one for work alerts.
+- **Activity log:** a record of the actions you take, such as check-ins, check-outs, repairs and shuttle changes, with the time, the app version, the device platform, an identifier for that installation of the app, and network details including your IP address.
+- **Location:** your device's precise location at the moment a recorded action happens, only while the Application is open and only if you have allowed location access. The [Staff Location Notice](StaffLocationNotice) explains this in more detail.
+- **Photos:** pictures you take or choose for repair records.
+- **Error reports:** technical details about crashes and errors in the Application.
+- **Beta access:** if you install the iOS beta on a personal device, the Apple ID email address you give us so that we can invite you.
 
-The Application collects your device's location to provide location-based features, improve the Application, and support related services.
+**Information about guests**
 
-*   Geolocation Services: The Service Provider may use location data to provide location-based features or content.
-*   Analytics and Improvements: Aggregated location data may help the Service Provider understand usage patterns and improve performance.
-*   Third-Party Services: Location data may be shared with third-party services used to support Application functionality, subject to this privacy policy and applicable law.
+- **Booking details** we receive from our online booking system: the name of the person who booked, their phone number and email address, the trip date and time, the rentals booked, amounts paid and owing, waiver status, and paddling experience given at booking.
+- **Trip details** staff add: check-in and check-out times, equipment assigned, shuttle seats and notes, staff notes, and any trip warnings the guest accepted.
+- **Loyalty details:** a loyalty membership number and points earned.
 
-**Your Rights**
+**How we use it**
 
-You may request access to, correction of, or deletion of your personal data held by the Service Provider. To exercise these rights, or to withdraw consent where processing is based on consent, contact the Service Provider at evan@evannorman.ca.
+- To run daily operations: checking equipment in and out, repairs, shuttles and reports.
+- To keep an accurate record of who did what, when and where, so that we can resolve questions about equipment, damage or charges, investigate mistakes, and keep guests and staff safe.
+- To control who can sign in and what each person can see or change.
+- To send work alerts to staff who asked for them.
+- To award loyalty points to guests who are members.
+- To find and fix problems in the Application.
 
-**Your California privacy rights (CCPA/CPRA)**
+The Application does not show ads and contains no advertising trackers. **TODO (Evan): confirm Lazy Day does not sell personal information, then keep the next sentence.** We do not sell personal information.
 
-If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at evan@evannorman.ca.
+**Where your information is stored, including outside Canada**
 
-The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
+Our own server runs in Canada (Vancouver). We also use the service providers below, and some of them store or process information **outside Canada, mainly in the United States**. While it is there, the laws of that country apply to it, and authorities there may be able to get access to it under those laws.
 
-For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to Email, Full Name. The information the Service Provider requests will be retained and used as described in this privacy policy.
+| Service provider (type) | What it receives | Country |
+| --- | --- | --- |
+| Cloud database we use as our booking and equipment database | Guest booking and trip details, staff accounts, repair records and photos | United States |
+| Logging and monitoring service | Staff activity log, including location when allowed, and error reports | United States |
+| Team messaging service | A daily loyalty summary listing guest names, email addresses, booking numbers and amounts paid | United States |
+| Network and security service that carries traffic to our server | Traffic passing to and from our server | United States company with servers in many countries |
+| Google sign-in | Your sign-in to the Application | United States |
+| Online booking system | Guest booking details are collected there and sent to us | **TODO (Evan): confirm country** |
+| Loyalty pass provider | Loyalty membership number and points only | **TODO (Evan): confirm country** |
+| Apple TestFlight and Google Play | What you give them to install the Application | United States |
 
-**Third Party Access**
+**TODO (Evan): decide whether to name each provider. The law asks for the countries and the purposes; naming the companies is optional.**
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+You can ask us for more information about how our service providers outside Canada handle personal information by contacting us at the address below.
 
-**International Data Transfers**
+**Who we share it with**
 
-The Service Provider or its third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms.
+We share personal information only with the service providers above, so that they can provide their service to us, and when the law requires it, such as under a court order. Inside Lazy Day, staff see only what their role in the Application allows.
 
-*   Standard Contractual Clauses (SCCs) approved by the European Commission
-*   Adequacy decisions or other legally recognized transfer mechanisms
-*   Your consent, where required and legally permitted
+**How long we keep it**
 
-Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.
+We keep personal information only as long as we reasonably need it for business or legal purposes. After that we delete it or make it anonymous.
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
-
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-
-The Service Provider may disclose User Provided and Automatically Collected Information:
-
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.
-
-**Opt-Out Rights**
-
-You can stop further collection of information from your mobile device or computer by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
-
-You can stop further collection of information from your device by ceasing to use the website. Ceasing to use will stop the website from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
-
-To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at evan@evannorman.ca.
-
-**Data Retention Policy**
-
-The Service Provider retains personal data based on its necessity for the stated purposes:
-
-*   User Provided Data: Retained for the duration of your use of the Application plus 12 months thereafter, unless longer retention is required by law
-*   Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance
-*   Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you
-*   Data required for legal compliance: Retained as long as required by applicable law
-
-You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at evan@evannorman.ca. Please note that some User Provided Data may be required for the Application to function properly.
-
-**Children**
-
-The Application is not intended for children under 16 years of age, or such higher age as required by applicable law. The Service Provider does not knowingly solicit data from children or market the Application to them.
-
-Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent. The Service Provider does not knowingly collect personally identifiable information from children under 16 years of age in violation of applicable law. In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider (evan@evannorman.ca) so that they will be able to take the necessary actions.
+| Information | How long we keep it |
+| --- | --- |
+| Guest booking and trip details | **TODO (Evan)** |
+| Staff activity log, including location | **TODO (Evan): match the logging service's retention setting** |
+| Daily loyalty summaries in team messaging | **TODO (Evan)** |
+| Repair records and photos | **TODO (Evan)** |
+| Staff accounts and alert settings | **TODO (Evan): for example, removed within a set time after someone leaves** |
 
 **Security**
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
+The Application needs a staff sign-in, and each person sees only what their role allows. Information travels between the app, our server and our service providers over encrypted connections. No system is perfectly secure, so please keep your device locked and your sign-in to yourself.
 
-**Data Breach Notification**
+**If there is a privacy breach**
 
-If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.
+If personal information is lost, or accessed or shared without authorization, and there is a real risk of significant harm to anyone, we will tell Alberta's Information and Privacy Commissioner without unreasonable delay, and we will tell the people affected as the law requires.
 
-**Changes**
+**Your rights**
 
-The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.
+You can ask to see the personal information we hold about you and ask us to correct it. Send your request to the contact below. We will answer within the time Alberta's law allows, which is normally 45 days. If you are not satisfied with our answer, you can contact the Office of the Information and Privacy Commissioner of Alberta.
 
-Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at evan@evannorman.ca.
+**Changes to this policy**
 
-This privacy policy is effective as of 2026-07-09
+We may update this policy. We will post the new version here with a new effective date, and we will tell staff about important changes.
 
-**Your Consent**
+This privacy policy is effective as of **TODO (Evan): the date it goes live**.
 
-Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.
+**Contact us**
 
-**Contact Us**
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at evan@evannorman.ca.
+For privacy questions or requests, contact Lazy Day at **TODO (Evan): a Lazy Day privacy contact name and email address**.
