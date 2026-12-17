@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below, and set the effective date at the bottom to the day this goes live.
+> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below. If you merge on a day other than 2026-12-17, change the effective date at the bottom to the merge date.
 
 This privacy policy explains how Lazy Day Raft Rentals ("Lazy Day", "we", "us") handles personal information in TagTrax (also shown as TapTrack), our staff app for Android and iOS, and in the TagTrax web pages that staff sign in to (together, the "Application").
 
@@ -88,7 +88,7 @@ You can ask to see the personal information we hold about you and ask us to corr
 
 We may update this policy. We will post the new version here with a new effective date, and we will tell staff about important changes.
 
-This privacy policy is effective as of **TODO (Evan): the date it goes live**.
+This privacy policy is effective as of 2026-12-17.
 
 **Contact us**
 
