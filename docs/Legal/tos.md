@@ -1,6 +1,6 @@
 **Terms of Use**
 
-> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below. If you merge on a day other than 2026-12-17, change the effective date at the bottom to the merge date.
+> **TODO (Evan), remove this box before merging:** if you merge on a day other than 2026-12-17, change the effective date at the bottom to the merge date.
 
 These terms apply to TagTrax (also shown as TapTrack), the Lazy Day Raft Rentals staff app for Android and iOS, and to the TagTrax web pages that staff sign in to (together, the "Application"). Lazy Day Raft Rentals is called "Lazy Day", "we" or "us" below.
 

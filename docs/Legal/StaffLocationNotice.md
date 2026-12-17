@@ -1,6 +1,6 @@
 **Staff Location Notice**
 
-> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below. Consider sharing this page with all staff who use TagTrax, for example at onboarding or at the start of the season.
+> **TODO (Evan), remove this box before merging:** consider sharing this page with all staff who use TagTrax, for example at onboarding or at the start of the season.
 
 This notice tells Lazy Day Raft Rentals staff what location information TagTrax (also shown as TapTrack) records about you, and why. Our [Privacy Policy](PrivacyPolicy.md) covers everything else the app handles.
 

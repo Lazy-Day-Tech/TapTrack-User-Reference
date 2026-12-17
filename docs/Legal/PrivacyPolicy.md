@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-> **TODO (Evan), remove this box before merging:** fill in every line marked TODO below. If you merge on a day other than 2026-12-17, change the effective date at the bottom to the merge date.
+> **TODO (Evan), remove this box before merging:** if you merge on a day other than 2026-12-17, change the effective date at the bottom to the merge date.
 
 This privacy policy explains how Lazy Day Raft Rentals ("Lazy Day", "we", "us") handles personal information in TagTrax (also shown as TapTrack), our staff app for Android and iOS, and in the TagTrax web pages that staff sign in to (together, the "Application").
 
@@ -12,7 +12,7 @@ The Application is a work tool for Lazy Day staff and for other people Lazy Day 
 
 **Information about staff and other authorized users**
 
-- **Account details:** your name, work email address, the Google account you sign in with, and your role and permissions in the Application.
+- **Account details:** your name, work email address, the account you sign in with, and your role and permissions in the Application.
 - **Alert settings:** a phone number, if you choose to give one for work alerts.
 - **Activity log:** a record of the actions you take, such as check-ins, check-outs, repairs and shuttle changes, with the time, the app version, the device platform, an identifier for that installation of the app, and network details including your IP address.
 - **Location:** your device's precise location each time the Application writes an entry to its activity log, only while the Application is open and only if you have allowed location access. The [Staff Location Notice](StaffLocationNotice.md) explains this in more detail.
@@ -22,9 +22,9 @@ The Application is a work tool for Lazy Day staff and for other people Lazy Day 
 
 **Information about guests**
 
-- **Booking details** we receive from our online booking system: the name of the person who booked, their phone number and email address, the trip date and time, the rentals booked, amounts paid and owing, waiver status, and paddling experience given at booking.
+- **Booking details** we receive from our booking system: the name of the person who booked, their phone number and email address, the trip date and time, the rentals booked, amounts paid and owing, waiver status, and paddling experience given at booking.
 - **Trip details** staff add: check-in and check-out times, equipment assigned, shuttle seats and notes, staff notes, and any trip warnings the guest accepted.
-- **Loyalty details:** a loyalty membership number and points earned.
+- **Loyalty details:** a loyalty membership number and points earned. A guest's loyalty card is kept in the digital wallet app on their own phone, and the company that makes that wallet app handles it there under its own privacy terms.
 
 **How we use it**
 
@@ -35,24 +35,23 @@ The Application is a work tool for Lazy Day staff and for other people Lazy Day 
 - To award loyalty points to guests who are members.
 - To find and fix problems in the Application.
 
-The Application does not show ads and contains no advertising trackers. **TODO (Evan): confirm Lazy Day does not sell personal information, then keep the next sentence.** We do not sell personal information.
+The Application does not show ads and contains no advertising trackers. We do not sell personal information.
 
 **Where your information is stored, including outside Canada**
 
-Our own server runs in Canada (Vancouver). We also use the service providers below, and some of them store or process information **outside Canada, mainly in the United States**. While it is there, the laws of that country apply to it, and authorities there may be able to get access to it under those laws.
+Our own server is in Canada. The company that hosts it is based in the United States. We also use the service providers below, and most of them store or process information **outside Canada, mainly in the United States**. While it is there, the laws of that country apply to it, and authorities there may be able to get access to it under those laws.
 
 | Service provider (type) | What it receives | Country |
 | --- | --- | --- |
+| Hosting provider for our server | Everything our server handles, including booking, trip, loyalty and staff account details | Stored in Canada, by a United States company |
 | Cloud database we use as our booking and equipment database | Guest booking and trip details, staff accounts, repair records and photos | United States |
 | Logging and monitoring service | Staff activity log, including location when allowed, and error reports | United States |
 | Team messaging service | A daily loyalty summary listing guest names, email addresses, booking numbers and amounts paid | United States |
 | Network and security service that carries traffic to our server | Traffic passing to and from our server | United States company with servers in many countries |
-| Google sign-in | Your sign-in to the Application | United States |
-| Online booking system | Guest booking details are collected there and sent to us | United States |
-| Loyalty pass provider | Loyalty membership number and points only | United States |
-| Apple TestFlight and Google Play | What you give them to install the Application | United States |
-
-**TODO (Evan): decide whether to name each provider. The law asks for the countries and the purposes; naming the companies is optional.**
+| Sign-in service | Your sign-in to the Application | United States |
+| Our booking system | Guest booking details are collected there and sent to us | United States |
+| Wallet pass provider, which puts loyalty cards in the digital wallet app on a guest's phone | Loyalty membership number and points earned | United States |
+| App distribution services for the Android and iOS versions | What you give them to install the Application | United States |
 
 You can ask us for more information about how our service providers outside Canada handle personal information by contacting us at the address below.
 
